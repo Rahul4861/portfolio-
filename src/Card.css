@@ -1,0 +1,18 @@
+.skill-card-small {
+  width: 100%;
+  height: 140px; 
+  border-radius: 12px;
+  padding: 10px;
+  transition: 0.3s ease;
+}
+
+.skill-card-small:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skill-img-small {
+  width: 50px;
+  height: 70px;
+  object-fit: contain;
+}

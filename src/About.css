@@ -1,0 +1,31 @@
+.about-section {
+  background: #f7f9fc;
+}
+
+.about-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+}
+
+.about-subtitle {
+  color: #007bff;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  line-height: 1.7;
+  color: #555;
+}
+
+.about-img {
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.about-buttons .btn {
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 30px;
+}

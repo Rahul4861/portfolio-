@@ -1,0 +1,36 @@
+.contact-section {
+  background: #f5f5f5;
+}
+
+.contact-info-box,
+.contact-form-box {
+  background: #fff;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.contact-info-box:hover,
+.contact-form-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.social-icons a {
+  margin-right: 12px;
+  font-size: 22px;
+  color: #555;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+.btn-primary {
+  background-color: #2d6cdf;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #1f53ba;
+}
